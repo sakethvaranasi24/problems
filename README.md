@@ -1,4 +1,4 @@
-# Hackerrank_problems
+# problems
 
 Archive of accepted coding challenge solutions, synced by [AlgorithmHub](https://github.com/dev-minsoo/AlgorithmHub).
 
@@ -6,10 +6,10 @@ Archive of accepted coding challenge solutions, synced by [AlgorithmHub](https:/
 
 | Platform | Solved |
 | --- | ---: |
-| LeetCode | 47 |
+| LeetCode | 0 |
 | 프로그래머스 | 0 |
-| HackerRank | 104 |
-| Total | 151 |
+| HackerRank | 1 |
+| Total | 1 |
 
 ## Platforms
 

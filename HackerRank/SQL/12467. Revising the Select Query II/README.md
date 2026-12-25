@@ -24,10 +24,10 @@ The **CITY** table is described as follows:
 | Item | Value |
 | --- | --- |
 | Status | Accepted |
-| Language | db2 |
+| Language | mysql |
 | Score | 10.0 |
 | Testcases | 1/1 passed |
-| Submission ID | 480282440 |
+| Submission ID | 489209924 |
 
 ---
 
