@@ -31,7 +31,7 @@ For example, if there are three records in the table with **CITY** values 'New Y
 | Language | db2 |
 | Score | 10.0 |
 | Testcases | 1/1 passed |
-| Submission ID | 480333972 |
+| Submission ID | 489264845 |
 
 ---
 
