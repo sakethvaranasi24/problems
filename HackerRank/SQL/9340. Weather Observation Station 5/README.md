@@ -26,10 +26,10 @@ where **LAT\_N** is the northern latitude and **LONG\_W** is the western longitu
 | Item | Value |
 | --- | --- |
 | Status | Accepted |
-| Language | db2 |
+| Language | mysql |
 | Score | 30.0 |
 | Testcases | 1/1 passed |
-| Submission ID | 480334149 |
+| Submission ID | 489265136 |
 
 ---
 
