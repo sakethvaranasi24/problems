@@ -21,10 +21,10 @@ Query the list of *CITY* names from **STATION** which have vowels (i.e., *a*, *e
 | Item | Value |
 | --- | --- |
 | Status | Accepted |
-| Language | db2 |
+| Language | mysql |
 | Score | 15.0 |
 | Testcases | 1/1 passed |
-| Submission ID | 481017814 |
+| Submission ID | 489330310 |
 
 ---
 
