@@ -67,9 +67,9 @@ The followers of 2 are {0,1}
 | --- | --- |
 | Status | Accepted |
 | Language | MySQL |
-| Runtime | 565 ms (73.28%) |
+| Runtime | 491 ms (74.49%) |
 | Memory | 0B (100.00%) |
-| Submission ID | 2123114313 |
+| Submission ID | 2226650820 |
 
 ---
 
