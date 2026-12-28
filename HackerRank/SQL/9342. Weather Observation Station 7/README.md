@@ -24,7 +24,7 @@ Query the list of *CITY* names ending with vowels (a, e, i, o, u) from **STATION
 | Language | mysql |
 | Score | 10.0 |
 | Testcases | 1/1 passed |
-| Submission ID | 480601834 |
+| Submission ID | 489328810 |
 
 ---
 
