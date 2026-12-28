@@ -24,7 +24,7 @@ Query the list of *CITY* names starting with vowels (i.e., `a`, `e`, `i`, `o`, o
 | Language | mysql |
 | Score | 10.0 |
 | Testcases | 1/1 passed |
-| Submission ID | 480601797 |
+| Submission ID | 489328490 |
 
 ---
 
