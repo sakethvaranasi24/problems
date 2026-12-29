@@ -21,10 +21,10 @@ Query the list of *CITY* names from **STATION** that *do not start* with vowels 
 | Item | Value |
 | --- | --- |
 | Status | Accepted |
-| Language | db2 |
+| Language | mysql |
 | Score | 15.0 |
 | Testcases | 1/1 passed |
-| Submission ID | 481192343 |
+| Submission ID | 489356076 |
 
 ---
 
