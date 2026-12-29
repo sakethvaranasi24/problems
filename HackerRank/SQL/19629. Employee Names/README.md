@@ -21,10 +21,10 @@ Write a query that prints a list of employee names (i.e.: the _name_ attribute) 
 | Item | Value |
 | --- | --- |
 | Status | Accepted |
-| Language | db2 |
+| Language | mysql |
 | Score | 10.0 |
 | Testcases | 1/1 passed |
-| Submission ID | 480334615 |
+| Submission ID | 489356169 |
 
 ---
 
