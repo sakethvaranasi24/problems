@@ -21,10 +21,10 @@ Query the *Name* of any student in **STUDENTS** who scored higher than $75$ *Mar
 | Item | Value |
 | --- | --- |
 | Status | Accepted |
-| Language | db2 |
+| Language | mysql |
 | Score | 15.0 |
 | Testcases | 1/1 passed |
-| Submission ID | 480334401 |
+| Submission ID | 489356358 |
 
 ---
 
