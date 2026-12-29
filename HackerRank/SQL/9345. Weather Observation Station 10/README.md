@@ -21,10 +21,10 @@ Query the list of *CITY* names from **STATION** that *do not end* with vowels. Y
 | Item | Value |
 | --- | --- |
 | Status | Accepted |
-| Language | db2 |
+| Language | mysql |
 | Score | 10.0 |
 | Testcases | 1/1 passed |
-| Submission ID | 481017998 |
+| Submission ID | 489355528 |
 
 ---
 
