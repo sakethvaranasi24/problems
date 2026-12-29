@@ -24,7 +24,7 @@ Query the list of *CITY* names from **STATION** that either do not start with vo
 | Language | mysql |
 | Score | 15.0 |
 | Testcases | 1/1 passed |
-| Submission ID | 489355982 |
+| Submission ID | 489356057 |
 
 ---
 
