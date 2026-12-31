@@ -29,7 +29,7 @@ Write a query identifying the *type* of each record in the **TRIANGLES** table u
 | Language | mysql |
 | Score | 20.0 |
 | Testcases | 1/1 passed |
-| Submission ID | 480537886 |
+| Submission ID | 489460013 |
 
 ---
 

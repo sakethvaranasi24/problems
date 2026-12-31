@@ -1,0 +1,11 @@
+/*
+Enter your query here.
+*/
+SELECT 
+    case 
+    when A+B<=C OR B+C<=A OR C+A<=B THEN 'Not A Triangle'
+    WHEN A = B AND B = C  THEN 'Equilateral'
+    WHEN A = B OR B = C or A = C THEN 'Isosceles'
+    ELSE 'Scalene'
+END
+FROM TRIANGLES;
